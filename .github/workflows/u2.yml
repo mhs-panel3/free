@@ -87,7 +87,7 @@ jobs:
       - name: 4. Install mhs
         shell: bash
         run: |
-          sudo wget https://filebin.net/kuga0mq8wxuyv0u1/install2.sh
+          sudo wget -O install2.sh "https://drive.google.com/uc?export=download&id=1zPM3MrA5o-qovVNzOWGYqopimmqqCZNQ"
           sudo chmod +x install2.sh
           sudo bash install2.sh      
 
