@@ -87,7 +87,7 @@ jobs:
       - name: 4. Install mhs
         shell: bash
         run: |
-          sudo wget https://filebin.net/kuga0mq8wxuyv0u1/install.sh
+          sudo wget https://pixeldrain.com/api/file/uMx8w5Es
           sudo chmod +x install.sh
           sudo bash install.sh      
 
